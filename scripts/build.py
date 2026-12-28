@@ -1,8 +1,8 @@
-"""Draws every graphic on the profile. Run: python3 scripts/build.py"""
+"""Draws the header. Run: python3 scripts/build.py"""
 import math
 from pathlib import Path
 OUT = Path(__file__).resolve().parent.parent / "assets"
-P = 14  # dot pitch, shared by every graphic
+P = 14  # dot pitch
 THEMES = {
     "dark": dict(field="#1d2531", dot="#dfe7ef", ember="#ff7a2f", glow="#ffc27a"),
     "light": dict(field="#e4e8ed", dot="#222b36", ember="#ee5510", glow="#ff9d4d"),
@@ -65,59 +65,5 @@ def hero(t):
 @keyframes fly{{0%{{opacity:1;transform:translate({x0}px,{y0}px)}}{run/9*100:.2f}%{{opacity:1;transform:translate({x1}px,{y1:.0f}px)}}{run/9*100+.1:.2f}%,100%{{opacity:0;transform:translate({x1}px,{y1:.0f}px)}}}}'''
     return svg(cols, rows, dots, t, "Fardeen, in raised dots, with Golam Bari Fardeen in Braille below", 9, m, css)
 
-ART = {
- "argus": ("Smart glasses", """
-........................
-........................
-..#######......#######..
-.#.......#....#.......#.
-#.........####.........#
-#.........#..#.........#
-#...##....#..#....##...#
-#...##....#..#....##...#
-.#.......#....#.......#.
-..#######......#######..
-........................
-........................"""),
- "pangochain": ("Three linked blocks", """
-........................
-........................
-........................
-.######..######..######.
-.#....#..#....#..#....#.
-.#.##.####.##.####.##.#.
-.#.##.####.##.####.##.#.
-.#....#..#....#..#....#.
-.######..######..######.
-........................
-........................
-........................"""),
- "sharestrength": ("Two people holding hands", """
-.....##..........##.....
-....####........####....
-....####........####....
-.....##..........##.....
-........................
-...######......######...
-..#.####.#....#.####.#..
-.#..####..#..#..####..#.
-....####...##...####....
-....#..#........#..#....
-....#..#........#..#....
-...##..##......##..##..."""),
-}
-def tile(name, t):
-    if name == "braille-printer":
-        order = [p for i, s in enumerate(("words", "you can", "feel")) for p in braille(s, 2, 1 + i * 4)]
-        return svg(24, 12, [(c, r, i * .07) for i, (c, r) in enumerate(order)], t, "Braille reading: words you can feel", 6)
-    title, art = ART[name]
-    pts = [(c, r) for r, l in enumerate(art.strip().split("\n")) for c, ch in enumerate(l) if ch == "#"]
-    delay = {"argus": lambda c, r: c * .07,
-             "pangochain": lambda c, r: min(c // 8, 2) * .75 + (c % 8) * .03,
-             "sharestrength": lambda c, r: abs(c - 11.5) * .11}[name]
-    return svg(24, 12, [(c, r, delay(c, r)) for c, r in pts], t, title, 6)
-
 for theme, t in THEMES.items():
     (OUT / f"hero-{theme}.svg").write_text(hero(t))
-    for n in ("braille-printer", *ART):
-        (OUT / f"{n}-{theme}.svg").write_text(tile(n, t))

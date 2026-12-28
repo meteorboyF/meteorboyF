@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" role="img">
+<title>Three versions of a legal document, each verified and linked to the last</title>
+<style>
+text{font:500 13px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:#e8edf3}
+.s{fill:#8d9bad}.k{fill:#101720;font-weight:600}
+.v{transform-box:fill-box;transform-origin:center;animation:seal 6s ease-out infinite both}@keyframes seal{0%{opacity:0;transform:scale(.6)}5%,92%{opacity:1;transform:none}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="400" height="220" rx="10"/></clipPath>
+<g clip-path="url(#c)"><rect width="400" height="220" fill="#101720"/>
+<rect x="26" y="36" width="100" height="148" rx="6" fill="#1a2330" stroke="#2f3b4b"/><text x="40" y="60">Filed</text><rect x="40" y="76" width="72" height="4" rx="2" fill="#2f3b4b"/><rect x="40" y="87" width="60" height="4" rx="2" fill="#2f3b4b"/><rect x="40" y="98" width="72" height="4" rx="2" fill="#2f3b4b"/><rect x="40" y="109" width="44" height="4" rx="2" fill="#2f3b4b"/>
+<path d="M26 144H126" stroke="#2f3b4b"/><text class="s" x="40" y="169">9f2c</text>
+<g class="v" style="animation-delay:0.0s"><circle cx="106" cy="164" r="9" fill="#ff7a2f"/><path d="M102 164L105 167.500L110.5 161" fill="none" stroke="#101720" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="150" y="36" width="100" height="148" rx="6" fill="#1a2330" stroke="#2f3b4b"/><text x="164" y="60">Amended</text><rect x="164" y="76" width="72" height="4" rx="2" fill="#2f3b4b"/><rect x="164" y="87" width="60" height="4" rx="2" fill="#2f3b4b"/><rect x="164" y="98" width="72" height="4" rx="2" fill="#2f3b4b"/><rect x="164" y="109" width="44" height="4" rx="2" fill="#2f3b4b"/>
+<path d="M150 144H250" stroke="#2f3b4b"/><text class="s" x="164" y="169">41ab</text>
+<g class="v" style="animation-delay:0.6s"><circle cx="230" cy="164" r="9" fill="#ff7a2f"/><path d="M226 164L229 167.500L234.5 161" fill="none" stroke="#101720" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><rect x="274" y="36" width="100" height="148" rx="6" fill="#1a2330" stroke="#2f3b4b"/><text x="288" y="60">Signed</text><rect x="288" y="76" width="72" height="4" rx="2" fill="#2f3b4b"/><rect x="288" y="87" width="60" height="4" rx="2" fill="#2f3b4b"/><rect x="288" y="98" width="72" height="4" rx="2" fill="#2f3b4b"/><rect x="288" y="109" width="44" height="4" rx="2" fill="#2f3b4b"/>
+<path d="M274 144H374" stroke="#2f3b4b"/><text class="s" x="288" y="169">c07e</text>
+<g class="v" style="animation-delay:1.2s"><circle cx="354" cy="164" r="9" fill="#ff7a2f"/><path d="M350 164L353 167.500L358.5 161" fill="none" stroke="#101720" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g><path d="M126 164H150" stroke="#ff7a2f" stroke-width="2"/><circle cx="126" cy="164" r="3" fill="#ff7a2f"/><circle cx="150" cy="164" r="3" fill="#ff7a2f"/><path d="M250 164H274" stroke="#ff7a2f" stroke-width="2"/><circle cx="250" cy="164" r="3" fill="#ff7a2f"/><circle cx="274" cy="164" r="3" fill="#ff7a2f"/>
+</g></svg>

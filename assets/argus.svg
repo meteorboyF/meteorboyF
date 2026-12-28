@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" role="img">
+<title>A corridor seen through the glasses, with a door and a chair recognised</title>
+<style>
+text{font:500 13px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:#e8edf3}
+.s{fill:#8d9bad}.k{fill:#101720;font-weight:600}
+.b{animation:lock 6s ease-out infinite both}@keyframes lock{0%{opacity:0}6%,92%{opacity:1}100%{opacity:0}}
+.w{transform-box:fill-box;transform-origin:center;animation:wave .9s ease-in-out infinite alternate}@keyframes wave{from{transform:scaleY(.35)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<clipPath id="c"><rect width="400" height="220" rx="10"/></clipPath>
+<g clip-path="url(#c)"><rect width="400" height="220" fill="#101720"/>
+
+<path d="M0 0H400L250 62H150Z" fill="#151e2a"/><path d="M0 220H400L250 128H150Z" fill="#1b2634"/>
+<path d="M0 0L150 62V128L0 220Z" fill="#121a25"/><path d="M400 0L250 62V128L400 220Z" fill="#121a25"/>
+<rect x="150" y="62" width="100" height="66" fill="#223042"/>
+<path d="M0 0L150 62M400 0L250 62M0 220L150 128M400 220L250 128" stroke="#2f3b4b"/>
+<path d="M186 128V76H214V128Z" fill="#3b4d64"/><circle cx="209" cy="104" r="1.6" fill="#e8edf3"/>
+<path d="M283 126V162M307 126V162M293 118V148M316 118V152" stroke="#6b7a8d" stroke-width="3.500" stroke-linecap="round"/>
+<path d="M293 80H317V116H293Z" fill="#7f8ea1"/><path d="M293 115H318L309 128H281Z" fill="#a9b5c3"/>
+<g class="b"><rect x="178" y="69" width="44" height="64" rx="3" fill="none" stroke="#ff7a2f" stroke-width="2"/><rect x="178" y="49" width="44" height="20" rx="3" fill="#ff7a2f"/><text class="k" x="200" y="63.500" text-anchor="middle">door</text></g>
+<g class="b" style="animation-delay:.5s"><rect x="272" y="72" width="54" height="97" rx="3" fill="none" stroke="#ff7a2f" stroke-width="2"/><rect x="272" y="52" width="54" height="20" rx="3" fill="#ff7a2f"/><text class="k" x="299" y="66.500" text-anchor="middle">chair</text></g>
+<rect x="18" y="172" width="246" height="34" rx="17" fill="#0a0f16" fill-opacity=".92"/><rect class="w" style="animation-delay:0.00s" x="34" y="185.0" width="3" height="8" rx="1.5" fill="#ff7a2f"/><rect class="w" style="animation-delay:-0.37s" x="40" y="182.0" width="3" height="14" rx="1.5" fill="#ff7a2f"/><rect class="w" style="animation-delay:-0.74s" x="46" y="179.0" width="3" height="20" rx="1.5" fill="#ff7a2f"/><rect class="w" style="animation-delay:-0.21s" x="52" y="183.0" width="3" height="12" rx="1.5" fill="#ff7a2f"/><rect class="w" style="animation-delay:-0.58s" x="58" y="180.0" width="3" height="18" rx="1.5" fill="#ff7a2f"/><rect class="w" style="animation-delay:-0.05s" x="64" y="184.5" width="3" height="9" rx="1.5" fill="#ff7a2f"/><rect class="w" style="animation-delay:-0.42s" x="70" y="181.5" width="3" height="15" rx="1.5" fill="#ff7a2f"/>
+<text x="86" y="193.500">What's in front of me?</text>
+</g></svg>
