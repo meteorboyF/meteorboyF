@@ -44,12 +44,34 @@ Connects people with disabilities to helpers they can hire for everyday tasks. P
 - **Integrity**: Hyperledger Fabric, IPFS, JWT, audit logging
 - **Interfaces**: React, JavaScript
 
-### A few wins
+### Awards
 
-- **Champion**, UIU Hackday, Best Product (Category 3)
-- **Champion**, Codex Dhaka Meetup Hackathon
-- **Champion**, scientific poster, at both Robolution 2025 and R&I Week 2025
-- **1st runner-up**, UIU final-year project show, for my thesis
+**Champion**
+- Best Product (Category 3), UIU Hackday
+- Codex Dhaka Meetup Hackathon
+- Scientific Poster, Robolution 2025, MIST Robotics Club
+- Scientific Poster, R&I Week 2025, UIU
+- Theatre Round, National English Olympiad 2017
+
+**Runner-up and placed**
+- 1st Runner-Up, FYDP 1 Project Show, Fall 2025, UIU (undergraduate thesis)
+- 1st Runner-Up, Microprocessor Lab Show, Spring 2025
+- 1st Runner-Up, Electronics Lab Show, Spring 2025
+- 1st Runner-Up, Scientific Poster, BRAC presents 1st S.N. Bose National Science Festival
+- 2nd Runner-Up, SAD Lab Show, Spring 2025
+- 3rd Runner-Up, Gemma Hackathon, IEEE Student Branch, UIU
+- 4th Runner-Up, AOOP Project Show, Spring 2026, UIU
+- 4th Runner-Up, DBMS Lab Project Show, Fall 2024, UIU
+- 3rd Place, Extempore Speech, Speech Weavers 2021, Eastern University
+
+**Finalist**
+- National Blockchain Olympiad (BCOL) 2025
+- Grand Finalist, Hult Prize 2024 (UIU Campus Round)
+- Grand Finalist (Top 10 nationwide), National English Olympiad 2017
+- Presentation Champ, Season 1
+
+**Funding**
+- Pre-seed funding of 20,000 BDT, Launchpad by UIHP@UIU 2025, part of the DEIED Project, supported by the ICT Division, Bangladesh Hi-Tech Park Authority and The World Bank
 
 When I'm not building, I help teach CSE labs and coordinate research projects at UIU's innovation centre, IRIIC.
 
